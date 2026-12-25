@@ -1,0 +1,29 @@
+X 1073741824
+record_gap 1 after 0 next 1
+record_gap 3 after 61 next 64
+record_missing_run 2 starting 62 ending 63
+count_le 100 99 density 0.9801980198
+record_gap 37 after 206 next 243
+record_missing_run 36 starting 207 ending 242
+count_le 1000 858 density 0.8571428571
+count_le 10000 9268 density 0.9267073293
+record_gap 1082 after 15302 next 16384
+record_missing_run 1081 starting 15303 ending 16383
+record_gap 7680 after 51369 next 59049
+record_missing_run 7679 starting 51370 ending 59048
+count_le 100000 86163 density 0.8616213838
+count_le 1000000 873592 density 0.8735911264
+record_gap 404719 after 3789585 next 4194304
+record_missing_run 404718 starting 3789586 ending 4194303
+count_le 10000000 8462770 density 0.8462769154
+record_gap 1582049 after 12766858 next 14348907
+record_missing_run 1582048 starting 12766859 ending 14348906
+count_le 100000000 86875369 density 0.8687536813
+count_le 1000000000 843449017 density 0.8434490162
+record_gap 134697150 after 939044674 next 1073741824
+record_missing_run 134697149 starting 939044675 ending 1073741823
+count_le_X 843449018 density 0.785523110269
+max_gap 134697150 after 939044674 next 1073741824
+max_completed_missing_run 134697149 starting 939044675 ending 1073741823
+final_incomplete_missing_run 0 starting 1073741825 ending 1073741824
+last_element 1073741824
